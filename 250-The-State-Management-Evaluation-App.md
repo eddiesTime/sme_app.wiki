@@ -1,9 +1,10 @@
-Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-10)
+  - [Introduction](#introduction)
   - [Weather App](#weather-app)
+     - [Additional Packages that Will Be Used](#additional-packages-that-will-be-used)
 
-### Introduction
+## Introduction
 
 To evaluate multiple state management solutions, I had to find a way to
 compare them. For this purpose, I choose to build an app with
@@ -12,7 +13,7 @@ requirements that SMSs had to fulfill. By having an app with predefined
 functionalities/requirements, the state management solutions can be
 directly compared in a specified scenario.
 
-### Weather App
+## Weather App
 
 Since I want to focus on the SMS part, I don’t want to spend a lot of
 time planning an app. So I have chosen to use the Weather App, build in
