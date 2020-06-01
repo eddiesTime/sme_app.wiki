@@ -63,5 +63,5 @@ include how Flutter reacts to state changes internally.
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki/120-What-Is-State%3F">Back to Top</a>
+<a href="#contents-of-the-section">Back to Top</a>
 </p>
