@@ -101,7 +101,7 @@ used. In chapter 6 - [References](https://github.com/eddiesTime/sme_app/wiki/600
 used in this guide can be found.
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/100-Prerequisites">Next Chapter: Prerequisites ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/100-Prerequisites">Next Chapter ></a>
 </p>
 
 <p align="center">
