@@ -648,3 +648,7 @@ Architecturally Significant Requirements,” *IEEE Softw.*, vol. 30, no.
 </div>
 
 </div>
+
+<p align="center">
+<a href="https://github.com/eddiesTime/sme_app/wiki">Back to Home</a>
+</p>
