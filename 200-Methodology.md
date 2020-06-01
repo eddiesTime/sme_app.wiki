@@ -9,7 +9,7 @@ will include Domain-Driven-Design. The fourth section consists of the
 architecture I have decided on. The fifth and last section of the
 chapter will show the application that has been build for this guide.
 
-Contents of the Chapter
+## Contents of the Chapter
 
   - [How can you Compare State Management Solutions to Evaluate
     Them?](#how-can-you-compare-state-management-solutions-to-evaluate-them)
