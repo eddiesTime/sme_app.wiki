@@ -19,7 +19,7 @@ overall results will be displayed.
 ### Maintainability
 
 | Criteria        | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| --------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| --------------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Maintainability | 1               | 2                      | 2    | 2    | 2                | 2     |
 
 *Table 01: Maintainability Scores*
@@ -32,7 +32,7 @@ overall results will be displayed.
 ### Extendability
 
 | Criteria      | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| ------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| ------------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Extendability | 1               | 2                      | 2    | 2    | 2                | 2     |
 
 *Table 02: Extendability Scores*
@@ -45,7 +45,7 @@ overall results will be displayed.
 ### Modularity
 
 | Criteria   | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| ---------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| ---------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Modularity | 1               | 2                      | 2    | 2    | 2                | 2     |
 
 *Table 03: Modularity Scores*
@@ -58,7 +58,7 @@ overall results will be displayed.
 ### Reusability
 
 | Criteria    | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| ----------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| ----------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Reusability | 1               | 1                      | 2    | 2    | 1                | 2     |
 
 *Table 04: Reusability Scores*
@@ -70,7 +70,7 @@ overall results will be displayed.
 ### Testability
 
 | Criteria    | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| ----------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| ----------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Testability | 2               | 2                      | 3    | 2    | 2                | 3     |
 
 *Table 05: Testability Scores*
@@ -86,7 +86,7 @@ overall results will be displayed.
 ### Synergy
 
 | Criteria | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| -------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| -------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Synergy  | 1               | 2                      | 2    | 2    | 1                | 2     |
 
 *Table 06: Synergy Scores*
@@ -103,7 +103,7 @@ overall results will be displayed.
 ### Time-To-Learn
 
 | Criteria      | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| ------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| ------------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Time-To-Learn | 3               | 3                      | 1    | 3    | 2                | 1     |
 
 *Table 07: Time-To-Learn Scores*
@@ -134,7 +134,7 @@ overall results will be displayed.
 ### Sources
 
 | Criteria | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| -------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| -------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Sources  | 3               | 3                      | 3    | 2    | 2                | 2     |
 
 *Table 08: Sources Scores*
@@ -155,7 +155,7 @@ overall results will be displayed.
 ### Boilerplate
 
 | Criteria    | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| ----------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| ----------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Boilerplate | 2               | 2                      | 1    | 2    | 3                | 1     |
 
 *Table 09: Boilerplate Scores*
@@ -171,7 +171,7 @@ overall results will be displayed.
 ### Side-Effect-Handling
 
 | Criteria             | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| -------------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| -------------------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Side-Effect-Handling | 1               | 1                      | 3    | 2    | 3                | 2     |
 
 *Table 10: Side-Effect-Handling Scores*
@@ -192,7 +192,7 @@ overall results will be displayed.
 ### Debugging
 
 | Criteria  | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| --------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| --------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Debugging | 2               | 2                      | 3    | 1    | 2                | 2     |
 
 *Table 11: Debugging Scores*
@@ -207,7 +207,7 @@ overall results will be displayed.
 ## Overall Results
 
 | Criteria             | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
-| -------------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
+| -------------------- | :-------------: | :--------------------: | :--: | :--: | :--------------: | :---: |
 | Maintainability      | 1               | 2                      | 2    | 2    | 2                | 2     |
 | Extendability        | 1               | 2                      | 2    | 2    | 2                | 2     |
 | Modularity           | 1               | 2                      | 2    | 2    | 2                | 2     |
