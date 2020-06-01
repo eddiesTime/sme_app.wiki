@@ -1,6 +1,6 @@
-Contents of the section
+##### Contents of the section
 
-  - [Introduction](#introduction-8)
+  - [Introduction](#introduction)
   - [Why DDD?](#why-ddd)
   - [Domain-Driven-Design Principles](#domain-driven-design-principles)
       - [Domain](#domain)
@@ -9,7 +9,7 @@ Contents of the section
       - [Entities](#entities)
       - [Factories](#factories)
 
-### Introduction
+## Introduction
 
 Domain-Driven-Design (DDD) is a software development approach introduced
 by Eric Evans in his book “*Domain-Driven-Design: Tackling Complexity in
@@ -18,7 +18,7 @@ problem defining the core domain is of utmost importance. The users of
 the software are the people who are familiar with the domain, and the
 software is developed to solve a problem they face.
 
-### Why DDD?
+## Why DDD?
 
 Evans answers the question as follows:
 
@@ -34,31 +34,31 @@ He recommends that the best way to do this is to make the software a
 reflection of the domain, which creates a ubiquitous language that the
 domain experts and developers can use.
 
-### Domain-Driven-Design Principles
+## Domain-Driven-Design Principles
 
 In this part, I will reduce the DDD principles to the ones used in the
 app.
 
-#### Domain
+### Domain
 
 A `domain` is an abstract area that defines a problem that needs to be
 solved. It can be composed of smaller subdomains.
 
-#### Layered Architecture
+### Layered Architecture
 
 DDD recommends using a *four-layered architecture* where the domain
 logic is focused on one layer, the domain layer, and not dependent on
 another. The other layers are the `infrastructure layer`, the
 `application layer`, and the `presentation layer`.
 
-#### Ubiquitous Language
+### Ubiquitous Language
 
 DDD refers to the `Ubiquitous language` as a must. The idea is that the
 developer and the user need to speak the same language, and the
 developers use it when coming up with class names, modules, variables,
 etc. This way, the code reads as if a user is speaking.
 
-#### Entities
+### Entities
 
 `Entities` are domain objects that are uniquely defined by a unique
 identifier, and not by their attributes. They are commonly described as
@@ -66,7 +66,7 @@ identities and the building blocks of the domain modeling. To put it in
 simpler words: Entities emphasize who they are rather than what they
 are.
 
-#### Factories
+### Factories
 
 They are used to create complex objects and ensure that the client has
 no knowledge of the internal details and functionality of that object
