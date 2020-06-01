@@ -16,3 +16,11 @@ Flutter and show how it works *under the hood*. The second section will
 cover what state in Flutter is. The third section will include how state
 changes in Flutter are handled internally. The fourth and last section
 will cover state management in Flutter.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/110-Flutter-under-the-Hood">Next Section: Flutter under the Hood ></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/eddiesTime/sme_app/wiki/100-Prerequisites">Back to Top</a>
+</p>
