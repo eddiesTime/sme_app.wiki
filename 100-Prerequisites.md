@@ -1,5 +1,3 @@
-# Prerequisites
-
 ## Contents of the Chapter
 
   - [Introduction](#introduction-1)
