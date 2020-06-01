@@ -59,7 +59,7 @@ That part covers the part about state in Flutter. The next part will
 include how Flutter reacts to state changes internally.
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/130-How-Does-Flutter-React-to-State-Changes%3F">Next Section: How Does Flutter React to State Changes? ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/130-How-Does-Flutter-React-to-State-Changes%3F">Next Section ></a>
 </p>
 
 <p align="center">
