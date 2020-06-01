@@ -1,12 +1,12 @@
-## Contents of the Section
+##### Contents of the Section
 
   - [Introduction](#introduction)
-  - [Definition](#definition)
+  - [Definition](#definitions)
   - [Ephemeral State](#ephemeral-state)
   - [Application State](#application-state)
   - [Decision Help](#decision-help)
 
-### Introduction
+## Introduction
 
 This section will cover what state in Flutter is. All the information in
 this section is taken from the official Flutter documentation.
@@ -14,7 +14,7 @@ this section is taken from the official Flutter documentation.
 To start this section, let’s take a look at the official definition of
 state in Flutter.
 
-### Definition
+## Definitions
 
 | 📕  | State | Whatever data you need in order to rebuild your UI at any moment in time \[15\] |
 | :------------: | :---: | :------------------------------------------------------------------------------ |
@@ -29,19 +29,19 @@ Flutter builds its UI with *Figure 01*:
 Now let’s dive deeper into state in Flutter. State in Flutter is divided
 into ephemeral state and application state.
 
-### Ephemeral State
+## Ephemeral State
 
 Ephemeral state is specified as mutable data which is only relevant to
 the widget holding this configuration. It is also called local state and
 can be implemented using a state object of a stateful widget as seen in
 [*It’s All Widgets*](#its-all-widgets).
 
-### Application State
+## Application State
 
 Application state, in contrast to ephemeral state, is data that is
 shared by multiple widgets, e.g., user data.
 
-### Decision Help
+## Decision Help
 
 When working with state in Flutter, there is no clear-cut rule about
 which type of state you should use. The documentation contains a
