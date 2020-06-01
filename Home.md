@@ -1,5 +1,3 @@
-# Introduction
-
 Contents of the Chapter
 
   - [Foreword](#foreword)
@@ -51,17 +49,17 @@ they should think about choosing it.
 
 The topics that will be covered are:
 
-  - some [prerequisites](#prerequisites) that you will need to
+  - some [prerequisites](https://github.com/eddiesTime/sme_app/wiki/100-prerequisites) that you will need to
     understand how Flutter works under the hood to realize state changes
     in the UI.
-  - the [methodology](#methodology) behind the guide
-  - the [results](#results) of the methodology, represented by the
+  - the [methodology](https://github.com/eddiesTime/sme_app/wiki/200-methodology) behind the guide
+  - the [results](https://github.com/eddiesTime/sme_app/wiki/300-results) of the methodology, represented by the
     implementation of each SMS
-  - an [evaluation](#evaluation) of the implemented SMS based on
+  - an [evaluation](https://github.com/eddiesTime/sme_app/wiki/400-evaluation) of the implemented SMS based on
     specified criteria
-  - a [recommendation](#recommendations) on which SMS is suited for
+  - a [recommendation](https://github.com/eddiesTime/sme_app/wiki/430-recommendations) on which SMS is suited for
     example, small-scale, middle-scale, and large-scale applications
-  - a [conclusion](#conclusion) of my personal retrospective view on the
+  - a [conclusion](https://github.com/eddiesTime/sme_app/wiki/500-conclusions) of my personal retrospective view on the
     guide and its future as well as my future work
 
 ## Creation Context
@@ -82,10 +80,10 @@ use the pronoun “you” to keep it that way.
 To get a full understanding of the guide, I advise to read it from
 chapter 1 to chapter 5. If you are only interested in the
 recommendations, jump straight to chapter 4, section 3 -
-[Recommendations](#recommendations).
+[Recommendations](https://github.com/eddiesTime/sme_app/wiki/430-recommendations).
 
 Most of the code examples, explicitly the code snippets in chapter 3 -
-[Results](#results), are taken from *SME-APP*, which is the example
+[Results](https://github.com/eddiesTime/sme_app/wiki/300-results), are taken from *SME-APP*, which is the example
 application that has been build for this guide. The full source code for
 the app is found [here](https://github.com/eddiesTime/sme_app).
 
@@ -99,5 +97,5 @@ throughout the guide:
 
 For the creation of this guide, a collection of books, blog posts,
 journal articles, official documentation, and YouTube videos has been
-used. In chapter 6 - [References](#references), a list of all sources
+used. In chapter 6 - [References](https://github.com/eddiesTime/sme_app/wiki/600-references), a list of all sources
 used in this guide can be found.
