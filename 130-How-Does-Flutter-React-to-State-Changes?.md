@@ -1,12 +1,12 @@
-## Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-4)
+  - [Introduction](#introduction)
   - [The Three Core Concepts of
     Flutter](#the-three-core-concepts-of-flutter)
   - [The Three Core Concepts in
     Action](#the-three-core-concepts-in-action)
 
-### Introduction
+## Introduction
 
 In the previous part about widgets, I have covered the widget types
 stateless widgets and stateful widgets, and how Flutter handles them
@@ -22,7 +22,7 @@ I will use the content provided by the video *How Flutter renders
 Widgets* from the talk by the Flutter team
 [\[16\]](https://www.youtube.com/watch?v=996ZgFRENMs).
 
-### The Three Core Concepts of Flutter
+## The Three Core Concepts of Flutter
 
 Since 2018 the way Flutter works internally has evolved. Additionally,
 to the widget and element tree, Flutter now uses a tree of
@@ -60,11 +60,11 @@ layout, and painting
 of the element on the UI.
 
 I have covered how the widget and element tree react to changes in the
-part about [`Stateful Widgets`](#stateful-widget). Now, let’s take the
+part about [Stateful Widgets](https://github.com/eddiesTime/sme_app/wiki/110-Flutter-under-the-Hood#stateful-widget). Now, let’s take the
 example widget `Foo` from *Figure 21* and extend our knowledge to
 include the render-object tree.
 
-### The Three Core Concepts in Action
+## The Three Core Concepts in Action
 
 |   ![Foo Example](https://i.imgur.com/LfP2EBW.png)    |
 | :--------------------------------------------------: |
@@ -86,7 +86,7 @@ example:
 
 In this example, I have a `RichText` widget that has been mounted to the
 widget tree by the Flutter, and the corresponding element and
-render-object as, seen in *Figure 22*.
+render-object as seen in *Figure 22*.
 
 | ![RichText Example](https://i.imgur.com/iG7r4El.png) |
 | :--------------------------------------------------: |
@@ -121,11 +121,11 @@ widget with the new one.
 | :-------------------------------------------------------: |
 | *Figure 24: New RichText Widget Replaces the Old Widget.* |
 
-As you’ve learned in [Stateful Widget](#stateful-widget), the element
+As you’ve learned in [Stateful Widget](https://github.com/eddiesTime/sme_app/wiki/110-Flutter-under-the-Hood#stateful-widget), the element
 now marks itself as dirty because the widget it references has been
 exchanged.
 
-In response to the change the element calls the widgets
+In response to the change, the element calls the widgets
 `updateRenderObject()` method.
 
 ``` dart
