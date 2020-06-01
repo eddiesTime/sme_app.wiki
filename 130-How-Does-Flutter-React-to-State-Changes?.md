@@ -1,4 +1,4 @@
-Contents of the Section
+## Contents of the Section
 
   - [Introduction](#introduction-4)
   - [The Three Core Concepts of
