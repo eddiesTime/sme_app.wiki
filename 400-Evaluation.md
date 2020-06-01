@@ -1,9 +1,9 @@
 ##### Contents of the Chapter
 
   - [Introduction](#introduction)
-  - [Evaluation Criteria](#evaluation-criteria)
-  - [Evaluation Results](#evaluation-results)
-  - [Recommendations](#recommendations)
+  - [Evaluation Criteria](https://github.com/eddiesTime/sme_app/wiki/410-Evaluation-Criteria)
+  - [Evaluation Results](https://github.com/eddiesTime/sme_app/wiki/420-Evaluation-Results)
+  - [Recommendations](https://github.com/eddiesTime/sme_app/wiki/430-Recommendations)
 
 ## Introduction
 
