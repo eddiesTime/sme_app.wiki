@@ -1,8 +1,6 @@
-## What Is State?
+## Contents of the Section
 
-Contents of the Section
-
-  - [Introduction](#introduction-3)
+  - [Introduction](#introduction)
   - [Definition](#definition)
   - [Ephemeral State](#ephemeral-state)
   - [Application State](#application-state)
@@ -18,7 +16,7 @@ state in Flutter.
 
 ### Definition
 
-| :closed\_book: | State | Whatever data you need in order to rebuild your UI at any moment in time \[15\] |
+| 📕  | State | Whatever data you need in order to rebuild your UI at any moment in time \[15\] |
 | :------------: | :---: | :------------------------------------------------------------------------------ |
 
 To emphasize its relevance in Flutter, I want to remind you about how
