@@ -92,7 +92,7 @@ the app is found [here](https://github.com/eddiesTime/sme_app).
 To highlight definitions, you will find the following approach
 throughout the guide:
 
-| :closed\_book: | Term | Definition |
+| 📕 | Term | Definition |
 | :------------: | :--: | :--------- |
 
 ## What Sources Were Used to Create this Guide?
