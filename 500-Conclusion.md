@@ -48,3 +48,11 @@ The reason for the change from Git Wiki to a summary results in my wish
 to write the bachelor thesis as an academic paper. With the thesis, I
 hope to become a part of Flutter related literature to the academic
 community.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/600-References">References ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-chapter">Back to Top</a>
+</p>
