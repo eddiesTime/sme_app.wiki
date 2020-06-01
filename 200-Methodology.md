@@ -20,9 +20,9 @@ architecture I have decided on. The fifth and last section of the
 chapter will show the application that has been build for this guide.
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/210-How-Can-you-Compare-State-Management-Solutions-to-Evaluate-Them%3F">Next Section: How Can you Compare State Management Solutions to Evaluate Them? ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/210-How-Can-you-Compare-State-Management-Solutions-to-Evaluate-Them%3F">Next Section ></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki/200-Methodology">Back to Top</a>
+<a href="#contents-of-the-chapter">Back to Top</a>
 </p>
