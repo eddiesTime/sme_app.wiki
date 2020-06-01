@@ -448,3 +448,11 @@ method `of(context)` as seen in *code snippet 07*:
 ```
 
 *Code snippet 07: Example how Theme Can Be Accessed*
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/120-What-Is-State%3F">Next Section: What Is State? ></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/eddiesTime/sme_app/wiki/110-Flutter-under-the-Hood">Back to Top</a>
+</p>
