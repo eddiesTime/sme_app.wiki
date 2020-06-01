@@ -105,5 +105,5 @@ used in this guide can be found.
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki#contents-of-the-chapter">Back to Top</a>
+<a href="https://github.com/eddiesTime/sme_app/wiki">Back to Top</a>
 </p>
