@@ -222,3 +222,11 @@ overall results will be displayed.
 | Total                | 18              | 22                     | 24   | 22   | 22               | 21    |
 
 *Table 12: Overall Scores*
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/430-Recommendations">Next Section ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section">Back to Top</a>
+</p>
