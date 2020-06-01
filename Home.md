@@ -99,3 +99,11 @@ For the creation of this guide, a collection of books, blog posts,
 journal articles, official documentation, and YouTube videos has been
 used. In chapter 6 - [References](https://github.com/eddiesTime/sme_app/wiki/600-references), a list of all sources
 used in this guide can be found.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/100-Prerequisites">Next Chapter: Prerequisites ></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/eddiesTime/sme_app/wiki#contents-of-the-chapter">Back to Top</a>
+</p>
