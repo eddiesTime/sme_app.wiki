@@ -80,5 +80,5 @@ the domain clean and ensures boundaries are kept.
 </p>
 
 <p align="center">
-<a href="#contents-of-the-section>Back to Top</a>
+<a href="#contents-of-the-section">Back to Top</a>
 </p>
