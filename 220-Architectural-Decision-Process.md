@@ -26,7 +26,7 @@ communication with the principle of contracts. \[22\]
 
 Uncle Bob’s clean architecture can be seen in *Figure 26*:
 
-| :closed\_book: | Contract | A contract in programming is a definition of methods and attributes that everyone who wants to use mentioned methods and attributes has to follow. A contract does not more or less than what is written in it. |
+| 📕  | Contract | A contract in programming is a definition of methods and attributes that everyone who wants to use mentioned methods and attributes has to follow. A contract does not more or less than what is written in it. |
 | :------------: | :------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 In software development, an example of a contract is an *interface*.
