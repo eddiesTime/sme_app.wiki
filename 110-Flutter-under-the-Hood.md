@@ -1,6 +1,6 @@
 ##### Contents of the Section
 
-  - [Introduction](#introduction-2)
+  - [Introduction](#introduction)
   - [Definitions](#definitions)
   - [It’s All Widgets](#its-all-widgets)
   - [Types of Widgets](#types-of-widgets)
