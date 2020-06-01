@@ -84,7 +84,7 @@ can be used instead and how easily refactoring the aftermath will be.
 This ease of changeability is what I was looking for.
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/230-Domain-Driven-Design">Next Section: Domain-Driven-Design ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/230-Domain-Driven-Design">Next Section ></a>
 </p>
 
 <p align="center">
