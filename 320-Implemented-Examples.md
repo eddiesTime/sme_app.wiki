@@ -1,8 +1,8 @@
-## Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-13)
-  - [Stateful Widget](#stateful-widget-1)
-  - [Inherited Widget](#inherited-widget-1)
+  - [Introduction](#introduction)
+  - [Stateful Widget](#stateful-widget)
+  - [Inherited Widget](#inherited-widget)
   - [ChangeNotifierProvider](#changenotifierprovider)
   - [Vanilla BLoC](#vanilla-bloc)
   - [BLoC with Flutter\_bloc](#bloc-with-flutter_bloc)
@@ -10,7 +10,7 @@
   - [MobX](#mobx)
   - [States Rebuilder](#states-rebuilder)
 
-### Introduction
+## Introduction
 
 In this section, I will present the state management solutions I have
 implemented in my architecture. To make it easier for you to follow, I
@@ -29,9 +29,9 @@ have split each example into five parts:
   - Disadvantages
       - A list of some disadvantages
 
-### Stateful Widget
+## Stateful Widget
 
-#### Introduction
+### Introduction
 
 In this example, I am going to show you how to use the `Stateful Widget`
 option to manage your application state. Stateful widget is one of
@@ -42,9 +42,9 @@ inspired by *Flutter Architecture Samples*
 This solution mutates the application data and then tells Flutter to
 update the UI. Therefore it follows the mutatable state principle.
 
-#### Concept
+### Concept
 
-In chapter 1 - [Prerequisites](#prerequisites), I have explained how
+In chapter 1 - [Prerequisites](https://github.com/eddiesTime/sme_app/wiki/100-Prerequisites), I have explained how
 stateful widgets work in detail. Therefore, I am keeping the explanation
 short in this chapter and advice you to revisit chapter one if you need
 more information.
@@ -53,7 +53,7 @@ Whenever you change data and want the UI to rebuild, you have to call
 the `setState()` method of the corresponding state object, which signals
 Flutter to rebuild the UI.
 
-#### Implementation
+### Implementation
 
 Do you remember *the principle of lifting state up*? It is the
 fundamental principle to manage app state with stateful widgets in
@@ -71,7 +71,7 @@ To keep the code as lean as possible in the UI, I have created the
 `AppState` class, which handles the state changes. This class finds its
 place in the application layer.
 
-##### Application Layer
+#### Application Layer
 
 ``` dart
 ...
@@ -131,7 +131,7 @@ call the state’s `setState()` method. These functions trigger the
 stateful widget to rebuild its children and are passed down the widget
 tree as a reference.
 
-##### Presentation Layer
+#### Presentation Layer
 
 ``` dart
 ...
@@ -222,13 +222,13 @@ content to build. Further down the code snippet, when the
 `RefreshIndicator` widget has been implemented, you will find the
 `refresh()` method getting assigned.
 
-#### Advantages
+### Advantages
 
   - very easy to understand and implement
   - tightly coupled to the widget
       - suitable for the ephemeral state
 
-#### Disadvantages
+### Disadvantages
 
   - has to be passed down each widget in the widget tree from ancestor
     to child
@@ -238,9 +238,9 @@ content to build. Further down the code snippet, when the
         [\[44\]](https://blog.codemagic.io/flutter-tutorial-pros-and-cons-of-state-management-approaches/)
   - the full tree is getting rebuilt when data changes
 
-### Inherited Widget
+## Inherited Widget
 
-#### Introduction
+### Introduction
 
 In this example, I am going to show you how I used the `Inherited
 Widget` option to manage the application state. Inherited widget is one
@@ -262,9 +262,9 @@ and the YouTube video about inherited widgets in the Widgets 101 series
 As well as the stateful widget, this one follows the mutable state
 principle.
 
-#### Concepts
+### Concepts
 
-In chapter 1 - [Prerequisites](#prerequisites), I have explained how
+In chapter 1 - [Prerequisites](https://github.com/eddiesTime/sme_app/wiki/100-Prerequisites), I have explained how
 inherited widgets work in detail. Therefore, I am keeping the
 explanation short in this chapter and advice you to revisit chapter one
 if you need more information.
@@ -272,7 +272,7 @@ if you need more information.
 The inherited widget sits above the lowest common ancestor and can be
 accessed in any descendant because of its nature.
 
-#### Implementation
+### Implementation
 
 The inherited widget example is at first a bit complex and overwhelming,
 but don’t worry. We will walk through it together.
@@ -281,7 +281,7 @@ but don’t worry. We will walk through it together.
 | :----------------------------------------------------------------------: |
 |       *Figure 31: Simplified Inherited Widget Example Widget Tree*       |
 
-##### Application Layer
+#### Application Layer
 
 ``` dart
 ...
@@ -351,7 +351,7 @@ class AppState {
 
 The code snippet above shows the implementation of the `AppState` class.
 
-##### Presentation Layer
+#### Presentation Layer
 
 ``` dart
 ...
@@ -497,7 +497,7 @@ The inherited widget provides access to its data with its static
 
 *Code snippet 20: Weather Widget*
 
-#### Advantages
+### Advantages
 
   - does not rely on third-party libraries
   - the amount of rebuild can be reduced by specifying conditions in the
@@ -506,7 +506,7 @@ The inherited widget provides access to its data with its static
   - allows descendants to access data and methods without the need to
     pass it down
 
-#### Disadvantages
+### Disadvantages
 
   - has been overly complicated during the first implementation
   - tightly coupled to the widget
@@ -514,9 +514,9 @@ The inherited widget provides access to its data with its static
   - unnecessary complicated to implement
   - full tree rebuilds when data changes
 
-### ChangeNotifierProvider
+## ChangeNotifierProvider
 
-#### Introduction
+### Introduction
 
 This state management solution has been endorsed by the Flutter team at
 the Google I/O 2019
@@ -538,16 +538,16 @@ state of an application.
 
 `ChangeNotifierProvider` follows the mutable state principle.
 
-#### Concepts
+### Concepts
 
-##### ChangeNotifier
+#### ChangeNotifier
 
 `ChangeNotifier` can be extended or mixed in with a `model` class to
 provide a change notification API. With the API, the method
 `notifyListeners()` can be used, which notifies its listeners that the
 state has been mutated and should be rebuilt.
 
-##### ChangeNotifierProvider
+#### ChangeNotifierProvider
 
 `ChangeNotifierProvider` is a widget, from the provider package, which
 injects a `ChangeNotifier` into the widget tree, and provides it to the
@@ -555,7 +555,7 @@ descendants. `ChangeNotifierProvider` rebuilds descendants that depend
 on the `ChangeNotifier` whenever the method `notifyListeners()` inside
 the `ChangeNotifier` is called.
 
-##### Consumer [\[52\]](https://pub.dev/documentation/provider/latest/provider/Consumer-class.html)
+#### Consumer [\[52\]](https://pub.dev/documentation/provider/latest/provider/Consumer-class.html)
 
 `Consumer<T>` is a widget from the provider package. It is used to
 access the instance of the corresponding `Provider<T>`, and passes the
@@ -566,7 +566,7 @@ value of the provider to its `build()` method.
 `notifyListeners()` call, the consumer’s build function runs and
 rebuilds the descendant widget.
 
-#### Implementation
+### Implementation
 
 For the implementation, I have followed the blog post *Flutter
 Architecture — My Provider Implementation Guide* by Dane Mackier
@@ -578,7 +578,7 @@ Let’s take a look at the implementation. As always, first comes the
 implementation inside the application layer and then the presentation
 layer.
 
-##### Application Layer
+#### Application Layer
 
 `WeatherNotifier` is used as a `ChangeNotifier` for the weather logic in
 the application. It contains `WeatherEntity`, which is is the weather
@@ -676,11 +676,11 @@ Whenever `WeatherEntity` changes, due to the methods
 `ChangeNotifierProvider` to update the UI by telling its descendants to
 run their builder callback.
 
-##### Presentation Layer
+#### Presentation Layer
 
 To access `WeatherNotifier` inside the presentation layer, it needs to
 be injected inside the lowest common ancestor with the help of
-`ChangeNotifierProvider` .
+`ChangeNotifierProvider`.
 
 ``` dart
 ...
@@ -757,22 +757,22 @@ It is essential to set the `listen` parameter inside
 `Provider.of<WeatherNotifier>` to false. Otherwise, it tries to reassign
 `WeatherNotifier` whenever `notifyListeners()` is being emitted.
 
-#### Advantages
+### Advantages
 
   - easy to implement
   - almost no boilerplate
   - simple
 
-#### Disadvantages
+### Disadvantages
 
   - difficult to keep track of state history
   - no state that represents the current status of the notifier
       - an enum has to be created and maintained
   - you need to keep track when not to listen for `notifyListeners()`
 
-### Vanilla BLoC
+## Vanilla BLoC
 
-#### Introduction
+### Introduction
 
 The BLoC (**B**usiness **Lo**gic **C**omponent) pattern was first
 introduced at the Google I/O 2018
@@ -784,7 +784,7 @@ The BLoC pattern provides a reactive approach to handle state changes in
 Flutter. It is based on `Streams`
 [\[55\]](https://api.dart.dev/stable/2.8.2/dart-async/Stream-class.html),
 which are a core concept of *asynchronous programming* in
-Dart.[\[56\]](https://dart.dev/tutorials/language/streams) The BLoC
+Dart [\[56\]](https://dart.dev/tutorials/language/streams.) The BLoC
 takes in events, runs the needed business logic if necessary, and
 outputs the resulting data.
 
@@ -793,7 +793,7 @@ management solution. You can either add mutated data to the stream or a
 new data object. In this example, the immutable approach has been
 implemented.
 
-#### Concept
+### Concept
 
 To understand the concept of BLoC, you will have to get familiar with
 the concept of streams in Dart.
@@ -850,7 +850,7 @@ are listening to a stream inside the BLoC. As you can see by the purple
 arrow, the orange widget is receiving data through a stream and can
 react to it.
 
-#### Implementation
+### Implementation
 
 For the implementation of the BLoC pattern. I have adapted two
 tutorials: *(1) Reactive Programming - Streams - BLoC*
@@ -938,7 +938,7 @@ event as parameter.
 The method `dispose()` has been overwritten, and closes the stream
 controllers inside `WeatherBloc` whenever the BLoC is disposed of.
 
-##### Application Layer
+#### Application Layer
 
 ``` dart
 ...
@@ -1006,7 +1006,7 @@ emitted by the stream. The new value is represented by an
 An `AsyncSnapshot` is a representation of the current state of the
 asynchronous data. Depending on the asynchronous data, the UI is built.
 
-##### Presentation Layer
+#### Presentation Layer
 
 ``` dart
 ...
@@ -1043,7 +1043,7 @@ asynchronous data. Depending on the asynchronous data, the UI is built.
 
 *Code snippet 27: Weather Widget in Presentation Layer*
 
-#### Advantages
+### Advantages
 
   - clear separation of concerns \_ no business logic inside the UI \_
     easier to test
@@ -1051,16 +1051,16 @@ asynchronous data. Depending on the asynchronous data, the UI is built.
   - plays well with Flutter’s reactivity
   - reduces the number of builds compared to `setState()`
 
-#### Disadvantages
+### Disadvantages
 
   - reactive programming is not straightforward
       - people have it difficult to understand reactive programming
   - a lot of boilerplate
   - the concepts take some time to get your head around
 
-### Bloc with Flutter\_bloc
+## Bloc with Flutter\_bloc
 
-#### Introduction
+### Introduction
 
 Bloc [\[66\]](https://pub.dev/packages/bloc) is a package developed by
 Felix Angelov. It extends the core principles of BLoC and provides a
@@ -1086,13 +1086,13 @@ It has been developed with three core values in mind:
 
 Bloc follows the immutable state principle.
 
-#### Concepts
+### Concepts
 
 To understand how Bloc differentiates from the Vanilla BLoC example, you
 have to take a look at the two principles in this example’s
 implementation.
 
-##### Concept of Bloc [\[68\]](https://bloclibrary.dev/#/coreconcepts)
+#### Concept of Bloc [\[68\]](https://bloclibrary.dev/#/coreconcepts)
 
 | ![Concept of Bloc](https://i.imgur.com/cOtE6aE.jpg) |
 | :-------------------------------------------------: |
@@ -1115,7 +1115,7 @@ implementation.
 For more concepts like *Transitions* and *BlocDelegate* visit
 bloclibrary.
 
-##### Concepts of Flutter\_bloc [\[69\]](https://bloclibrary.dev/#/flutterbloccoreconcepts)
+#### Concepts of Flutter\_bloc [\[69\]](https://bloclibrary.dev/#/flutterbloccoreconcepts)
 
   - BlocBuilder
       - A widget, which requires a `Bloc` and a `builder()` function. It
@@ -1141,12 +1141,12 @@ bloclibrary.
 For more concepts like *MultiBlocProvider*, *MultiBlocListener*,
 *RepositoryProvider* and *MultiRepositoryProvider* visit bloclibrary.
 
-#### Implementation
+### Implementation
 
 Let’s walk through the implementation of the `WeatherBloc` inside the
 application layer and how it can be accessed in the presentation layer.
 
-##### Application Layer
+#### Application Layer
 
 Inside the application layer, the `WeatherBloc` is specified with its
 three essential concepts: *(1) events, (2) states, and (3) Bloc*.
@@ -1265,7 +1265,7 @@ class WeatherBloc extends Bloc<WeatherEvent, WeatherState> {
 
 Now, let’s take a look at how the Bloc can be accessed in the UI.
 
-##### Presentation Layer
+#### Presentation Layer
 
 The first step to access the Bloc is to use `BlocProvider` to inject an
 instance of the Bloc to the widget tree. Since multiple Blocs need to be
@@ -1357,7 +1357,7 @@ states `LoadingFailure, Loading, Loaded` is specified.
 
 *Code snippet 32: Weather Widget in Presentation Layer*
 
-#### Advantages
+### Advantages
 
   - unidirectional data flow
   - simple API
@@ -1366,15 +1366,15 @@ states `LoadingFailure, Loading, Loaded` is specified.
   - implementation of the initial state
   - side-effects handled in listeners
 
-#### Disadvantages
+### Disadvantages
 
   - still a lot of boilerplate
   - too much overhead for small examples
   - it takes time to understand
 
-### Redux
+## Redux
 
-#### Introduction
+### Introduction
 
 For this example, I have used the Redux example by Brian Egan at Flutter
 Samples
@@ -1400,42 +1400,42 @@ Redux follows the immutable state principle. The state object is
 read-only and can only be changed by returning a new state object inside
 a reducer.
 
-#### Concept
+### Concept
 
-##### Concepts of Redux
+#### Concepts of Redux
 
 The explanation of the following concepts is taken from the Redux
 example from Flutter Architecture Samples by Brian Egan
 [\[28\]](https://github.com/brianegan/flutter_architecture_samples):
 
-###### State
+##### State
 
 The state is an immutable object that lives at the top of your widget
 hierarchy within a `Store`. To create a new `State` an `Action` must be
 dispatched.
 
-###### Store
+##### Store
 
 The store is passed down to all descendants via an `InheritedWidget`,
 the `StoreProvider`.
 
-###### Action
+##### Action
 
 `Actions` will be picked up by a `Reducer`, which is a function that
 builds and returns a new `State` based on the previous `State` and the
 `Action` that was dispatched.
 
-###### Reducer
+##### Reducer
 
 `Reducers` are pure functions.
 
-###### Middleware
+##### Middleware
 
 `Middlewares` run in response to an `Action` that is dispatched and
 executed before the `Reducer`. This allows you to intercept an `Action`
 and fetch data in response.
 
-###### Selector
+##### Selector
 
 To read data from the `State` use `selector` functions.
 
@@ -1461,39 +1461,39 @@ The `Reducer` returns a new state object with the data provided by the
 action. With the new state object, the UI rebuilds to represent that
 state.
 
-##### Concepts of flutter\_redux
+#### Concepts of flutter\_redux
 
-###### StoreProvider
+##### StoreProvider
 
 The `StoreProvider` injects the store into the widget tree and provides
 it to all descendants in need.
 
-###### StoreConnector
+##### StoreConnector
 
 `StoreConnector` is a descendant widget that gets the store from the
 nearest `StoreProvider` ancestor and converts the store into a
 `ViewModel`. Whenever the store emits a change event, the widget will be
 rebuilt.
 
-###### StoreBuilder
+##### StoreBuilder
 
 `StoreBuilder` passes down the store to a widget’s `builder()` function.
 
-#### Implementation
+### Implementation
 
 Let’s walk through the implementation of the Redux example.
 
 This walkthrough will cover the implementation inside the presentation
 layer as well as the implementation inside the application layer.
 
-##### Application Layer
+#### Application Layer
 
 To keep the implementation part *lean*, only the weather relevant Redux
 components are shown.
 
-##### State
+#### State
 
-###### App State
+##### App State
 
 ``` dart
 ...
@@ -1526,7 +1526,7 @@ The app state consists of multiple smaller state objects to have a
 separation in concern inside the store. For example, `WeatherState`.
 This makes it easy to split the state visually into separate components.
 
-###### Weather State
+##### Weather State
 
 ``` dart
 ...
@@ -1555,7 +1555,7 @@ weather state can be: *(1) initial and (2) isRefreshing*. The
 `isRefreshing` is a flag to mark if the weather data is being fetched or
 refreshed.
 
-##### Actions
+#### Actions
 
 ``` dart
 ...
@@ -1587,7 +1587,7 @@ dispatched to start a process to update the weather state. Since the
 state is read-only, it can only be changed by an action. Therefore, all
 actions need to be specified here.
 
-##### Middleware
+#### Middleware
 
 ``` dart
 /// This middleware takes care of the asynchronous portion of
@@ -1671,9 +1671,9 @@ Depending on the result of the asynchronous call, a new `Action` is
 being dispatched. The action then gets processed by its responding
 reducer.
 
-##### Reducers
+#### Reducers
 
-###### AppReducer
+##### AppReducer
 
 ``` dart
 ...
@@ -1697,7 +1697,7 @@ the result of a reducer. And since there are multiple reducers for
 different actions, a collection of reducers, e.g., `weatherReducer`, is
 assigned to `weatherState`.
 
-###### WeatherReducer
+##### WeatherReducer
 
 ``` dart
 ...
@@ -1743,7 +1743,7 @@ WeatherState _setNoWeatherState(
 The `weatherReducer` is a collection of reducers related to
 `WeatherState`.
 
-##### Selectors
+#### Selectors
 
 ``` dart
 ...
@@ -1769,7 +1769,7 @@ Sometimes it is necessary to access only single attributes from a state.
 This is where `Selectors` come into play. Selectors are pure functions,
 that return the specified attribute.
 
-##### Presentation Layer
+#### Presentation Layer
 
 To implement Redux to a Flutter application, it needs to be initialized
 at the beginning of the application - *the main*. This is the result of
@@ -1853,23 +1853,23 @@ In the method `_buildUI()`, a `StoreConnector` is used to connect the UI
 to the Redux store. The `converter` callback returns the weather state,
 which is used to determine which UI to build.
 
-#### Advantages
+### Advantages
 
   - a clear separation of concerns
   - a single source of truth
   - easy to test
   - immutability
 
-#### Disadvantages
+### Disadvantages
 
   - very complex
   - difficult to learn
   - a lot of boilerplate
   - simple functionalities require overhead to implement
 
-### MobX
+## MobX
 
-#### Introduction
+### Introduction
 
 This example has been build with the help of Reso Coder’s written MobX
 tutorial
@@ -1897,7 +1897,7 @@ modification automatically triggers `Reactions` if specified.
 
 MobX follows the mutable state principle.
 
-#### Concepts
+### Concepts
 
 MobX consists of three core concepts: *(1) Observables, (2) Actions and
 (3) Reactions* [\[75\]](https://mobx.netlify.app/concepts).
@@ -1938,7 +1938,7 @@ a `Home` page after a successful login.
 `Reactions` can also be used to fire `Actions` to start a specified
 process.
 
-#### Implementation
+### Implementation
 
 For the implementation of the MobX example, three packages have to be
 downloaded:
@@ -1958,14 +1958,14 @@ The package `mobx_codegen` provides annotations that can be added to the
 MobX code to reduce the amount of boilerplate needed. The added
 annotations are:
 
-  - **???**
-  - **???**
-  - **???**
+  - **\@observable**
+  - **\@computed**
+  - **\@action**
 
 As usual, the code implementation will be separated into the application
 layer and presentation layer for the weather function.
 
-##### Application Layer
+#### Application Layer
 
 To be able to use `mobx_codegen`, the `WeatherStore` class needs to be
 mixed with the `Store` class. With the help of the `Store Mixin`, the
@@ -2084,7 +2084,7 @@ way to handle *initial state*, and the developer has to decide how to
 handle it himself. In this example, an `enum` has been created to
 represent the state of the store.
 
-##### Presentation Layer
+#### Presentation Layer
 
 The weather store has to be injected into the widget tree to access it
 in the application. The injection is done with the help of the
@@ -2166,7 +2166,7 @@ which, in this example, is the computed observable `state`. Whenever a
 tracked observable or computed observable changes, the widget gets
 rebuilt.
 
-#### Advantages
+### Advantages
 
   - no unnecessary boilerplates
       - focus on the key features
@@ -2174,16 +2174,16 @@ rebuilt.
   - easy to learn
   - easy to use
 
-#### Disadvantages
+### Disadvantages
 
   - no mutation history for undo/redo
   - more “magic”
       - a lot of logic happens in MobX internally
       - difficult to debug
 
-### States Rebuilder
+## States Rebuilder
 
-#### Introduction
+### Introduction
 
 The example has been build following the written tutorial *States
 Rebuilder - ZERO Boilerplate Flutter State Management* by Reso Coder
@@ -2197,7 +2197,7 @@ States Rebuilder can be used as a mutable or immutable state management
 solution. Therefore, it follows both principles. In this example, it is
 used as a mutable state management solution.
 
-#### Concept
+### Concept
 
 The concepts of States Rebuilder are taken out of the *README.md* of the
 official dart package
@@ -2214,7 +2214,7 @@ notifies the *many (Observers)*, which triggers an automatic update
 `ReactiveModel` is the representation of the observable, which multiple
 observers can listen to.
 
-##### ReactiveModel
+#### ReactiveModel
 
 `ReactiveModel` is an abstract class, which id wrapped around a
 `singleton`. A singleton “ensure a class only has one instance, and
@@ -2230,7 +2230,7 @@ of the singleton (`setState`, `setValue`).
 The singleton can also be accessed as a simple model without the
 provided getters and methods of the *ReactiveModel*.
 
-##### StateBuilder
+#### StateBuilder
 
 *Is one out of four observer widgets*, which can be used to connect the
 UI to a `ReactiveModel`. The other three observer widgets are:
@@ -2253,13 +2253,13 @@ parameter instead of a `builder` parameter. The difference in these
 parameters is that `child` will not be rebuilt when the observer
 receives notifications from its observables.
 
-##### Injector
+#### Injector
 
 `Injector` is a stateful widget that is used to register and unregister
 `Models/ReactiveModels`, interfaces and flavors. It provides getters to
 access a registered instance in any descendant in the widget tree.
 
-#### Implementation
+### Implementation
 
 For the example the package `states_rebuilder`
 [\[80\]](https://pub.dev/packages/states_rebuilder) has to be added to
@@ -2268,7 +2268,7 @@ the pubspec.yaml file.
 As usual, the code implementation will be separated into the application
 layer and presentation layer for the weather function.
 
-##### Application Layer
+#### Application Layer
 
 In states rebuilder, the model is usually named `store`. Therefore, in
 the example, the model for weather-related functionality is called
@@ -2333,7 +2333,7 @@ In the method `_weatherChanged()`, the method `setState()` provided by
 the `ReactiveModel` class is used to mutate the state of the store and
 imply a notification to its observable.
 
-##### Presentation Layer
+#### Presentation Layer
 
 To access the `WeatherStore` inside the application, it needs to be
 injected into the widget tree.
@@ -2441,14 +2441,14 @@ Inside the `builder` parameter, the attribute `whenConnectionState` of
 `models`) is used to handle different connections states, e.g.,
 `isIdle`, and build the corresponding UI.
 
-#### Advantages
+### Advantages
 
   - all-in-one package
   - easy to use
   - easy to learn
   - no unnecessary boilerplate
 
-#### Disadvantages
+### Disadvantages
 
   - strongly coupled to its own `Dependency Injection`
       - all-or-nothing solution
