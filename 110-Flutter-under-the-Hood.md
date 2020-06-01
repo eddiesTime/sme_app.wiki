@@ -154,7 +154,7 @@ to the widget tree. Then it call its `createElement()` method
 In reaction to the `createElement()` method Flutter mounts the
 `StatelessElement` onto the `Element Tree`. I will explain what the
 element tree is later in the section: [*How does Flutter react to state
-changes?*](#flutter-does-flutter-react-to-state-changes). For now,
+changes?*](https://github.com/eddiesTime/sme_app/wiki/130-How-Does-Flutter-React-to-State-Changes%3F). For now,
 please bear with me.
 
 After the `StatelessElement` has been mounted, it asks its referenced
