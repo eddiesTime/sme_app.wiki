@@ -1,6 +1,6 @@
-## Contents of the Chapter
+##### Contents of the Chapter
 
-  - [Introduction](#introduction-23)
+  - [Introduction](#introduction)
   - [Evaluation Criteria](#evaluation-criteria)
   - [Evaluation Results](#evaluation-results)
   - [Recommendations](#recommendations)
