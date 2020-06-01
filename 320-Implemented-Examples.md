@@ -2453,3 +2453,12 @@ Inside the `builder` parameter, the attribute `whenConnectionState` of
   - strongly coupled to its own `Dependency Injection`
       - all-or-nothing solution
   - hard to master
+
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/400-Evaluation">Next Chapter ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section">Back to Top</a>
+</p>
