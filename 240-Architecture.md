@@ -84,3 +84,11 @@ specify how to manage API calls, and thereby fulfills its contract. The
 dependency on the models is used to define data transfer objects
 [\[30\]](https://martinfowler.com/bliki/LocalDTO.html) which are used to
 transfer the raw data from the API/database into objects.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/250-The-State-Management-Evaluation-App">Next Section ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section">Back to Top</a>
+</p>
