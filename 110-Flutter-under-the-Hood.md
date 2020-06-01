@@ -1,6 +1,4 @@
-## Flutter under the Hood
-
-Contents of the Section
+## Contents of the Section
 
   - [Introduction](#introduction-2)
   - [Definitions](#definitions)
@@ -19,7 +17,7 @@ So, *what is Flutter?*
 
 ### Definitions
 
-| :closed\_book: | Flutter | Flutter is Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase [\[5\]](https://flutter.dev/) |
+| 📕  | Flutter | Flutter is Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase [\[5\]](https://flutter.dev/) |
 | :------------: | :-----: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 The official Flutter documentation states that Flutter is declarative.
@@ -432,7 +430,7 @@ accessed from any descendant in the widget tree, as highlighted in
 
 To access the `Inherited Widget`, the `BuildContext` is used.
 
-| :closed\_book: | BuildContext | The build context handles the location of the widget in the tree \[14\] |
+| 📕  | BuildContext | The build context handles the location of the widget in the tree \[14\] |
 | :------------: | :----------: | :---------------------------------------------------------------------- |
 
 An example of an inherited widget you should be familiar with is
