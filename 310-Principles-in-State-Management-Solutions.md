@@ -162,3 +162,11 @@ Even though immutable state solutions address the disadvantages of
 mutable state solutions, they come with a drawback - boilerplate. For
 example, the simplest functionality implemented in BLoC requires quite a
 lot of overhead.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/320-Implemented-Examples">Next Section ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section">Back to Top</a>
+</p>
