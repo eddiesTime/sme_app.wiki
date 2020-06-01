@@ -1,14 +1,14 @@
-Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-26)
+  - [Introduction](#introduction)
   - [Variation in Priorities](#variation-of-priorities)
   - [Recommendations](#recommendations-1)
 
-### Introduction
+## Introduction
 
 I want to use this section to give you a personal recommendation on
 which state management solutions, in my opinion, are suited to be *the
-right tool for the jop.* This principle is something that you most
+right tool for the job.* This principle is something that you most
 likely have heard multiple times on different occasions. In this guide,
 the right tool for the job applies to the variation in priorities when
 it comes to applications, from examples to large-scale applications and
@@ -18,7 +18,7 @@ I am going to start the section by pointing out the change of priorities
 and finish it with my recommendation, for example, small-scale,
 medium-scale, and large-scale applications.
 
-### Variation in Priorities
+## Variation in Priorities
 
 As I have shown in [chapter 3](#results), state management solutions
 have different advantages and disadvantages based on the core principles
@@ -45,9 +45,9 @@ your focus shifts from a quick execution of your logic to the focus on
 the bigger picture, e.g., that the application is easy to maintain, easy
 to extend, and robust. You focus on quality attributes.
 
-### Recommendations
+## Recommendations
 
-#### Example
+### Example
 
 When you want to create a small example to showcase how a problem can be
 fixed or how something works, you usually priorities quick execution and
@@ -59,7 +59,7 @@ something every Flutter developer knows.
 
 My recommendation for examples is: **Stateful Widget**
 
-#### Small-scale Application
+### Small-scale Application
 
 When your goal is to build a small-scale application, you priorities a
 state management solution that is easy to learn and minimizes the amount
@@ -71,7 +71,7 @@ some level of extendibility.
 My recommendations for small-scale applications are:
 **ChangeNotifierProvider & MobX**
 
-#### Medium-scale Application
+### Medium-scale Application
 
 When your goal is to build a medium-scale application, you will find
 yourself in a dilemma where you have to decide between state management
@@ -82,7 +82,7 @@ small-scale and large-scale recommendations.
 My recommendations for medium-scale applications are: **Bloc, MobX,
 States Rebuilder, Redux**
 
-#### Large-scale Application
+### Large-scale Application
 
 When your goal is to build a large-scale application, your priorities
 shift from criteria like easy to learn and a minimal amount of
@@ -101,5 +101,5 @@ way around. Nonetheless, when you want to build a large-scale Flutter
 application and are not fixed on specifics, it is a valid SMS.
 
 You have reached the end of this chapter. The next chapter
-[*Conclusion*](#conclusion) is going to contain my personal evaluation
+[*Conclusion*](https://github.com/eddiesTime/sme_app/wiki/500-Conclusion) is going to contain my personal evaluation
 of this guide and what I intend to do in the future.
