@@ -93,3 +93,11 @@ application*.
 
 This covers the methodology chapter. The next chapter -
 [Results](https://github.com/eddiesTime/sme_app/wiki/300-results) covers the results of the implementation.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/300-Results">Next Chapter ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section">Back to Top</a>
+</p>
