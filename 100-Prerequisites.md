@@ -18,7 +18,7 @@ changes in Flutter are handled internally. The fourth and last section
 will cover state management in Flutter.
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/110-Flutter-under-the-Hood">Next Section: Flutter under the Hood ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/110-Flutter-under-the-Hood">Next Section ></a>
 </p>
 
 <p align="center">
