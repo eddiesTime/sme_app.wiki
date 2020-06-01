@@ -74,3 +74,11 @@ manipulation. As advised by Evans, factories provide encapsulation. They
 also ensure the standardization of object instantiation and ensure the
 objects do not care about the creation themselves. This helps at keeping
 the domain clean and ensures boundaries are kept.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/240-Architecture">Next Section ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section>Back to Top</a>
+</p>
