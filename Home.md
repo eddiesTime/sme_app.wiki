@@ -59,7 +59,7 @@ The topics that will be covered are:
     specified criteria
   - a [recommendation](https://github.com/eddiesTime/sme_app/wiki/430-recommendations) on which SMS is suited for
     example, small-scale, middle-scale, and large-scale applications
-  - a [conclusion](https://github.com/eddiesTime/sme_app/wiki/500-conclusions) of my personal retrospective view on the
+  - a [conclusion](https://github.com/eddiesTime/sme_app/wiki/500-conclusion) of my personal retrospective view on the
     guide and its future as well as my future work
 
 ## Creation Context
