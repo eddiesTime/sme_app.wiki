@@ -1,22 +1,22 @@
-Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-25)
+  - [Introduction](#introduction)
   - [Quality Attribute Criteria
     Results](#quality-attribute-criteria-results)
   - [Personal Chosen Criteria
     Results](#personal-chosen-criteria-results)
   - [Overall Results](#overall-results)
 
-### Introduction
+## Introduction
 
 This section contains the results of the evaluation of the SMS. First,
 the results for the quality attribute criteria will be presented. Then
 the personal chosen criteria results. And finally, finished with the
 overall results will be displayed.
 
-### Quality Attribute Criteria Results
+## Quality Attribute Criteria Results
 
-#### Maintainability
+### Maintainability
 
 | Criteria        | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | --------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -29,7 +29,7 @@ overall results will be displayed.
     it. Therefore the maintainability suffers the larger the application
     grows.
 
-#### Extendability
+### Extendability
 
 | Criteria      | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | ------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -42,7 +42,7 @@ overall results will be displayed.
     through all widgets in between makes it worse, which is the same
     case here.
 
-#### Modularity
+### Modularity
 
 | Criteria   | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | ---------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -55,7 +55,7 @@ overall results will be displayed.
     it. Therefore the maintainability suffers the larger the application
     grows.
 
-#### Reusability
+### Reusability
 
 | Criteria    | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | ----------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -67,7 +67,7 @@ overall results will be displayed.
   - ChangeNotifierProvider: Flutter specific.
   - States Rebuilder: Flutter specific.
 
-#### Testability
+### Testability
 
 | Criteria    | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | ----------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -81,9 +81,9 @@ overall results will be displayed.
   - Redux: Since most of the components in Redux are pure functions,
     they are easy to test without mocking.
 
-### Personal Chosen Criteria Results
+## Personal Chosen Criteria Results
 
-#### Synergy
+### Synergy
 
 | Criteria | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | -------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -100,7 +100,7 @@ overall results will be displayed.
     handle D.I., and State Rebuilder’s dependency injection does not
     play well with the architecture’s D.I. solution.
 
-#### Time-To-Learn
+### Time-To-Learn
 
 | Criteria      | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | ------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -131,7 +131,7 @@ overall results will be displayed.
     display a `ProgressLoadingIndicator`, it would take me even more
     time.
 
-#### Sources
+### Sources
 
 | Criteria | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | -------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -152,7 +152,7 @@ overall results will be displayed.
     more. Furthermore, there are tons of examples and tutorials on how
     to implement the bloc pattern.
 
-#### Boilerplate
+### Boilerplate
 
 | Criteria    | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | ----------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -168,7 +168,7 @@ overall results will be displayed.
   - Redux: The strict combination of concepts includes at least one
     action, one reducer, and one state to add a feature.
 
-#### Side-Effect-Handling
+### Side-Effect-Handling
 
 | Criteria             | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | -------------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -189,7 +189,7 @@ overall results will be displayed.
   - States Rebuilder: Emphasises a specific Observer Widget to handle
     side-effects.
 
-#### Debugging
+### Debugging
 
 | Criteria  | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | --------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
@@ -204,7 +204,7 @@ overall results will be displayed.
   - MobX: Since MobX is handling a lot of logic internally, it is
     difficult to track down a bug.
 
-### Overall Results
+## Overall Results
 
 | Criteria             | Stateful Widget | ChangeNotifierProvider | Bloc | MobX | States Rebuilder | Redux |
 | -------------------- | --------------- | ---------------------- | ---- | ---- | ---------------- | ----- |
