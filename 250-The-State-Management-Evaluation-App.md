@@ -92,4 +92,4 @@ management solution work with the other packages used by the
 application*.
 
 This covers the methodology chapter. The next chapter -
-[Results](#results) covers the results of the implementation.
+[Results](https://github.com/eddiesTime/sme_app/wiki/300-results) covers the results of the implementation.
