@@ -1,9 +1,9 @@
-## Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-6)
+  - [Introduction](#introduction)
   - [Principle of Orthogonality](#principle-of-orthogonality)
 
-### Introduction
+## Introduction
 
 To compare different state management solutions, I had to find a
 scenario in which they can be compared. For this purpose, I have decided
