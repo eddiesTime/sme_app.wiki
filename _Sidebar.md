@@ -7,7 +7,7 @@
    3. [How Does Flutter React to State Changes?](https://github.com/eddiesTime/sme_app/wiki/How-Does-Flutter-React-to-State-Changes%3F)
    4. [State Management](https://github.com/eddiesTime/sme_app/wiki/State-Management)
 2. [Methodology](https://github.com/eddiesTime/sme_app/wiki/Methodology)
-   1. [How Can you Compate State Management Solutions to Evaluate Them?](https://github.com/eddiesTime/sme_app/wiki/State-Management)
+   1. [How Can you Compare State Management Solutions to Evaluate Them?](https://github.com/eddiesTime/sme_app/wiki/State-Management)
    2. [Architectural Desicion Process](https://github.com/eddiesTime/sme_app/wiki/Architectural-Decision-Process)
    3. [Domain-Driven-Design](https://github.com/eddiesTime/sme_app/wiki/Domain-Driven-Design)
    4. [Architecture](https://github.com/eddiesTime/sme_app/wiki/Architecture)
