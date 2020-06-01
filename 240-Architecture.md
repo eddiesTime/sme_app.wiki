@@ -2,7 +2,7 @@
 
   - [Introduction](#introduction)
   - [Architecture vs. State Management vs. Folder
-    Structure](#architecture-vs-state-management-vs-folder-structure)
+    Structure](#architecture-vsstate-management-vsfolder-structure)
   - [My Architecture](#my-architecture)
 
 ## Introduction
