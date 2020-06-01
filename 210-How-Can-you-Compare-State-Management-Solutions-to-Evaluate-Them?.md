@@ -30,9 +30,9 @@ The next challenge is to find an architecture that follows this
 principle.
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/220-Architectural-Decision-Process">Next Section: Architectural Desicion Process ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/220-Architectural-Decision-Process">Next Section ></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki/210-How-Can-you-Compare-State-Management-Solutions-to-Evaluate-Them%3F">Back to Top</a>
+<a href="#contents-of-the-section">Back to Top</a>
 </p>
