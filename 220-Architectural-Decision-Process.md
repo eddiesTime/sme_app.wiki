@@ -88,5 +88,5 @@ This ease of changeability is what I was looking for.
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki/220-Architectural-Decision-Process">Back to Top</a>
+<a href="#contents-of-the-chapter">Back to Top</a>
 </p>
