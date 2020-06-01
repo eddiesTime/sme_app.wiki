@@ -31,3 +31,11 @@ information to the score.
 
 The chapter is separated into three sections: *(1) Evaluation Criteria,
 (2) Evaluation Results, and (3) Recommendations*.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/410-Evaluation-Criteria">Next Section ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-chapter">Back to Top</a>
+</p>
