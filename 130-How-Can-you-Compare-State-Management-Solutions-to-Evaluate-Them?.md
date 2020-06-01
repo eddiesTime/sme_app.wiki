@@ -1,4 +1,4 @@
-Contents of the Section
+## Contents of the Section
 
   - [Introduction](#introduction-6)
   - [Principle of Orthogonality](#principle-of-orthogonality)
