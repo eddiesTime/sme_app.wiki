@@ -154,9 +154,9 @@ management* is and talk about the basic principle that is used in
 Flutter to manage state.
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/140-State-Management">Next Section: State Management ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/140-State-Management">Next Section ></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki/130-How-Does-Flutter-React-to-State-Changes%3F">Back to Top</a>
+<a href="#contents-of-the-section">Back to Top</a>
 </p>
