@@ -2,7 +2,7 @@
 
   - [Introduction](#introduction)
   - [Variation in Priorities](#variation-of-priorities)
-  - [Recommendations](#recommendations-1)
+  - [Recommendations](#recommendations)
 
 ## Introduction
 
@@ -20,11 +20,11 @@ medium-scale, and large-scale applications.
 
 ## Variation in Priorities
 
-As I have shown in [chapter 3](#results), state management solutions
+As I have shown in [chapter 3](https://github.com/eddiesTime/sme_app/wiki/300-Results), state management solutions
 have different advantages and disadvantages based on the core principles
 of mutable and immutable state. Because of the distinct nature of these
 solutions, they vary in some criteria and therefore received different
-scores, as shown in [chapter 4](#evaluation).
+scores, as shown in [chapter 4](https://github.com/eddiesTime/sme_app/wiki/400-Evaluation).
 
 The top score in the evaluation does not imply that it is automatically
 the *silver bullet* for your application state management concerns.
