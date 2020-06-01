@@ -1,11 +1,11 @@
-Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-9)
+  - [Introduction](#introduction)
   - [Architecture vs. State Management vs. Folder
     Structure](#architecture-vs-state-management-vs-folder-structure)
   - [My Architecture](#my-architecture)
 
-### Introduction
+## Introduction
 
 When looking into how to use the principles of DDD to plan my example
 application’s architecture, I have found the DDD series by Matt Rešetár,
@@ -19,7 +19,7 @@ But before getting into more detail about my architecture, I want to
 emphasize on a common mistake made by the community when it comes to
 architecture.
 
-### Architecture vs. State Management vs. Folder Structure
+## Architecture vs. State Management vs. Folder Structure
 
 A common mistake made by the community is the use of `architecture`,
 `state management`, and `folder structure` interchangeably. Most Flutter
@@ -49,7 +49,7 @@ Examples for architecture are:
 To summarise it, an architecture should *set the outer boundaries of
 your application*.
 
-### My Architecture
+## My Architecture
 
 As you can see in *Figure 27*, the architecture is closely related to
 Reso Coders architecture proposal.
