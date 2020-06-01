@@ -1,4 +1,4 @@
-## Contents of the Section
+##### Contents of the Section
 
   - [Introduction](#introduction-2)
   - [Definitions](#definitions)
@@ -8,14 +8,14 @@
       - [Stateful Widget](#stateful-widget)
       - [Inherited Widget](#inherited-widget)
 
-### Introduction
+## Introduction
 
 This section covers what Flutter is, what widgets are, and how they work
 together.
 
 So, *what is Flutter?*
 
-### Definitions
+## Definitions
 
 | 📕  | Flutter | Flutter is Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase [\[5\]](https://flutter.dev/) |
 | :------------: | :-----: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -49,7 +49,7 @@ to be written.
 I have mentioned widgets a couple of times in the previous paragraph. So
 let’s take a look at what widgets are in the next part.
 
-### It’s All Widgets
+## It’s All Widgets
 
 To explain what widgets are and their role in Flutter, I will reference
 the official Flutter documentation
@@ -86,12 +86,12 @@ uses different types of widgets with different behavior.
 
 Let’s take a look at the different types of widgets.
 
-### Types of Widgets
+## Types of Widgets
 
 Internally, Flutter uses three different types of widgets: *(1)
 Stateless Widgets, (2) Stateful Widgets, and (3) Inherited Widgets.*
 
-#### Stateless Widget
+### Stateless Widget
 
 To explain what a stateless widget is and how it works, I will summarise
 the YouTube video “*How to Create Stateless Widgets - Flutter Widgets
@@ -208,7 +208,7 @@ finished. *But what if we want to tell Flutter to display a different
 text than “*Hello World*”?* This question will be answered in the next
 part which introduces the next widget type - `Stateful Widget`.
 
-#### Stateful Widget
+### Stateful Widget
 
 To explain what a `Stateful Widget` is and how it works, I will
 summarise the YouTube video *How Stateful Widgets Are Used Best -
@@ -394,7 +394,7 @@ widget getting exchanged.
 In this part, I have covered what a `Stateful Widget` is and how it is
 used to update the UI. The next part is about `Inherited Widgets`.
 
-#### Inherited Widget
+### Inherited Widget
 
 The `Inherited Widget` is the third and last type of widgets I will
 cover in this section.
