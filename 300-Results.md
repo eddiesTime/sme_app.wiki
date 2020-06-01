@@ -1,6 +1,6 @@
 ## Contents of the Chapter
 
-  - [Introduction](#introduction-11)
+  - [Introduction](#introduction)
   - [Principles in State Management
     Solutions](#principles-in-state-management-solutions)
   - [Implemented Examples](#implemented-examples)
