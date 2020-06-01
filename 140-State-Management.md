@@ -1,15 +1,15 @@
-## Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-5)
-  - [Definition](#definition-2)
+  - [Introduction](#introduction)
+  - [Definition](#definition)
   - [Principle of Lifting State Up](#principle-of-lifting-state-up)
 
-### Introduction
+## Introduction
 
 This part will cover state management and introduce the fundamental
 principle that is used to manage state in Flutter.
 
-### Definition
+## Definition
 
 State management in Flutter is the management of application state
 changes and making it accessible. This state is used by multiple widgets
@@ -27,7 +27,7 @@ an ancestor?* Furthermore, *how do different widgets from different
 subtrees get access to the same data?* That is where the principle of
 `Lifting-State-Up` comes into play.
 
-### Principle of Lifting State Up
+## Principle of Lifting State Up
 
 The principle of lifting-state-up describes that you have to find the
 lowest common ancestor of two widgets that need access to the state and
@@ -36,5 +36,5 @@ pass the state down from this ancestor.
 Furthermore, this principle is being used in any state management
 solution you will find.
 
-That finishes [Chapter 1 - Prerequisites](#prerequisites). The next
-chapter will cover my [methodology](#methodology)
+That finishes [Chapter 1 - Prerequisites](https://github.com/eddiesTime/sme_app/wiki/100-prerequisites). The next
+chapter will cover my [methodology](https://github.com/eddiesTime/sme_app/wiki/200-methodology)
