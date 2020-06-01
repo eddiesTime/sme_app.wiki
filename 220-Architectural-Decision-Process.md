@@ -1,17 +1,19 @@
-Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-7)
+  - [Introduction](#introduction)
   - [Clean Architecture](#clean-architecture)
   - [Domain-Driven-Design](#domain-driven-design)
 
-### Introduction
+## Introduction
 
-### Clean Architecture
+This section will include the architectural decision process I took to find an architecture that fits my needs. It will cover Clean Architecture and Domain-Driven Design.
 
-The first architecture I looked at is *Clean Architecture* by Uncle Bob.
-\[23\]
+## Clean Architecture
 
-In Uncle Bob’s clean architecture, he shows the benefits of a clean
+The first architecture I looked at is *Clean Architecture* by Uncle Bob
+\[23\].
+
+In Uncle Bob’s clean architecture, he shows the benefits of clean
 architecture where the focus is on use cases, the central business goals
 of the application.
 
@@ -22,7 +24,7 @@ inversion.*
 The first concept states that source code dependencies are only allowed
 from outer layers to inner layers. The concept of dependency inversion
 introduces the use of interfaces on each layer to enable cross-layer
-communication with the principle of contracts. \[22\]
+communication with the principle of contracts \[22\].
 
 Uncle Bob’s clean architecture can be seen in *Figure 26*:
 
@@ -66,12 +68,12 @@ are the latest fads in technology” \[24\].
 I’ve decided to take a look into DDD when recognizing the same problem
 when it comes to state management in Flutter.
 
-### Domain-Driven-Design
+## Domain-Driven-Design
 
 DDD is the second approach I took to plan my software example. It led me
 to the Flutter Europe 2020 conference talk about *Strategic
 Domain-Driven-Design* by Majid
-Hajian[\[25\]](https://www.youtube.com/watch?v=lGv6KV5u75k&t=2260s). He
+Hajian [\[25\]](https://www.youtube.com/watch?v=lGv6KV5u75k&t=2260s). He
 proposes an architecture based on the principles of DDD. In his talk, he
 emphasizes the advantages of Domain-Driven-Design and how it can be used
 to build scalable and maintainable software. During his architecture
