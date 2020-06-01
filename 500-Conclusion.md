@@ -1,6 +1,6 @@
-# Contents of the Chapter
+###### Contents of the Chapter
 
-  - [Introduction](#introduction-27)
+  - [Introduction](#introduction)
   - [Evaluation of the Guide](#evaluation-of-the-guide)
   - [What Is Planned for the Future?](#what-is-planned-for-the-future)
 
