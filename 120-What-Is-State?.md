@@ -16,7 +16,7 @@ state in Flutter.
 
 ## Definitions
 
-| 📕  | State | Whatever data you need in order to rebuild your UI at any moment in time \[15\] |
+| 📕  | State | Whatever data you need in order to rebuild your UI at any moment in time \[15\](https://flutter.dev/docs/development/data-and-backend/state-mgmt/ephemeral-vs-app) |
 | :------------: | :---: | :------------------------------------------------------------------------------ |
 
 To emphasize its relevance in Flutter, I want to remind you about how
