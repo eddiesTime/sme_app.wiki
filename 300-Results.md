@@ -1,9 +1,9 @@
-## Contents of the Chapter
+##### Contents of the Chapter
 
   - [Introduction](#introduction)
   - [Principles in State Management
-    Solutions](#principles-in-state-management-solutions)
-  - [Implemented Examples](#implemented-examples)
+    Solutions](https://github.com/eddiesTime/sme_app/wiki/310-Principles-in-State-Management-Solutions)
+  - [Implemented Examples](https://github.com/eddiesTime/sme_app/wiki/320-Implemented-Examples)
 
 ## Introduction
 
