@@ -34,7 +34,7 @@ into ephemeral state and application state.
 Ephemeral state is specified as mutable data which is only relevant to
 the widget holding this configuration. It is also called local state and
 can be implemented using a state object of a stateful widget as seen in
-[*It’s All Widgets*](#its-all-widgets).
+[*It’s All Widgets*](https://github.com/eddiesTime/sme_app/wiki/120-Its-All-Widgets).
 
 ## Application State
 
