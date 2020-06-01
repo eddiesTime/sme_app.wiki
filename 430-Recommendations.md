@@ -103,3 +103,11 @@ application and are not fixed on specifics, it is a valid SMS.
 You have reached the end of this chapter. The next chapter
 [*Conclusion*](https://github.com/eddiesTime/sme_app/wiki/500-Conclusion) is going to contain my personal evaluation
 of this guide and what I intend to do in the future.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/500-Conclusion">Next Chapter ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section">Back to Top</a>
+</p>
