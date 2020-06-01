@@ -121,3 +121,11 @@ implemented, and how well it works.
 `Debugging` in the context of the evaluation is defined as how easy bugs
 can be debugged with the SMS. To be more precise, how difficult is it to
 track the bug inside the implementation of the SMS.
+
+<p align="right">
+<a href="https://github.com/eddiesTime/sme_app/wiki/420-Evaluation-Results">Next Section ></a>
+</p>
+
+<p align="center">
+<a href="#contents-of-the-section">Back to Top</a>
+</p>
