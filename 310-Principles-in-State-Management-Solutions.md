@@ -1,10 +1,10 @@
-Contents of the Section
+##### Contents of the Section
 
-  - [Introduction](#introduction-12)
+  - [Introduction](#introduction)
   - [Principle of Mutable State](#principle-of-mutable-state)
   - [Principle of Immutable State](#principle-of-immutable-state)
 
-### Introduction
+## Introduction
 
 As you have noticed by now, state management is a hot topic in the
 Flutter community. Therefore it is not surprising that a lot of people
@@ -16,7 +16,7 @@ part, I am going to summarise his article:
 State management solutions can be divided into one out of two
 principles: *(1) mutable state and (2) immutable state*.
 
-### Principle of Mutable State
+## Principle of Mutable State
 
 Mutability is specified by its characteristic that object values can
 change over time
@@ -84,7 +84,7 @@ changes.
 On the other hand, mutable state management solutions shine with their
 lack of boilerplate code and are easy to learn and implement.
 
-### Principle of Immutable State
+## Principle of Immutable State
 
 Immutability is defined by its characteristic that object values cannot
 be changed after its initializing \[42\].
