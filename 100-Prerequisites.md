@@ -22,5 +22,5 @@ will cover state management in Flutter.
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki/100-Prerequisites">Back to Top</a>
+<a href="#contents-of-the-chapter">Back to Top</a>
 </p>
