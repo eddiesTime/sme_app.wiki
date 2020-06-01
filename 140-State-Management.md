@@ -40,9 +40,9 @@ That finishes [Chapter 1 - Prerequisites](https://github.com/eddiesTime/sme_app/
 chapter will cover my [methodology](https://github.com/eddiesTime/sme_app/wiki/200-methodology)
 
 <p align="right">
-<a href="https://github.com/eddiesTime/sme_app/wiki/200-Methodology">Next Chapter: Methodology ></a>
+<a href="https://github.com/eddiesTime/sme_app/wiki/200-Methodology">Next Chapter ></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/eddiesTime/sme_app/wiki/140-State-Management">Back to Top</a>
+<a href="#contents-of-the-section">Back to Top</a>
 </p>
