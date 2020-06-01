@@ -1,7 +1,7 @@
 ##### Contents of the Section
 
   - [Introduction](#introduction)
-  - [Definition](#definitions)
+  - [Definitions](#definitions)
   - [Ephemeral State](#ephemeral-state)
   - [Application State](#application-state)
   - [Decision Help](#decision-help)
@@ -34,7 +34,7 @@ into ephemeral state and application state.
 Ephemeral state is specified as mutable data which is only relevant to
 the widget holding this configuration. It is also called local state and
 can be implemented using a state object of a stateful widget as seen in
-[*It’s All Widgets*](https://github.com/eddiesTime/sme_app/wiki/120-Its-All-Widgets).
+[*It’s All Widgets*](https://github.com/eddiesTime/sme_app/wiki/110-Flutter-under-the-Hood#its-all-widgets).
 
 ## Application State
 
